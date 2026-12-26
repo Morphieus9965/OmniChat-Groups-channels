@@ -1,0 +1,12 @@
+{
+  "name": "OmniChat",
+  "short_name": "OmniChat",
+  "description": "Groups, channels, and chats in one progressive web app.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1410",
+  "theme_color": "#128c7e",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
